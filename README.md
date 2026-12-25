@@ -8,7 +8,8 @@ A native macOS menu bar app (Swift / SwiftUI / AppKit) that turns your MacBook t
 </p>
 
 <p align="center">
-  <img src="docs/menubar.png" alt="TrackpadMod menu bar popover" width="290" />
+  <img src="docs/menubar.png" alt="TrackpadMod menu bar popover" width="300" />
+  <img src="docs/settings-zones.png" alt="TrackpadMod Zones & Bar settings" width="420" />
 </p>
 
 ## Features
