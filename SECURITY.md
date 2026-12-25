@@ -21,4 +21,4 @@ If you discover a security or privacy issue, please open a private security advi
 - Steps to reproduce
 - Any relevant console logs or crash reports
 
-I aim to acknowledge reports within 48 hours and address confirmed issues as quickly as possible.
+I may or may not acknowledge issues that do not affect my experience of this app
