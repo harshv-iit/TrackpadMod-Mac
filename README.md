@@ -3,6 +3,7 @@
   <h1>TrackpadMod</h1>
   <p><strong>Turn your MacBook trackpad into a multi-zone control surface whenever you hold a modifier key.</strong></p>
   <p>
+    <a href="https://github.com/harshv-iit/TrackpadMod-Mac/releases/tag/v1"><strong>⬇ Download Latest Release</strong></a> ·
     <a href="#features">Features</a> ·
     <a href="#build--run">Build &amp; Run</a> ·
     <a href="SECURITY.md">Security</a>
