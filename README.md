@@ -37,6 +37,5 @@ You can also open `Package.swift` directly in Xcode for editing. To build a dist
 ## Permissions
 Grant **Accessibility** access under **System Settings → Privacy & Security → Accessibility** so TrackpadMod can intercept events while the trigger key is held and send media/shortcut actions.
 
-## Security & License
-- See [SECURITY.md](SECURITY.md) for privacy details and vulnerability reporting.
+## License
 - Released under the [MIT License](LICENSE).
