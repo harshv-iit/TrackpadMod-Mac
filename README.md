@@ -1,6 +1,14 @@
-# TrackpadMod
-
-A native macOS menu bar app (Swift / SwiftUI / AppKit) that turns your MacBook trackpad into a multi-zone control surface whenever you hold a modifier key.
+<div align="center">
+  <img src="docs/app-icon.png" width="112" height="112" alt="TrackpadMod icon" />
+  <h1>TrackpadMod</h1>
+  <p><strong>Turn your MacBook trackpad into a multi-zone control surface whenever you hold a modifier key.</strong></p>
+  <p>
+    <a href="#features">Features</a> ·
+    <a href="#build--run">Build &amp; Run</a> ·
+    <a href="SECURITY.md">Security</a>
+  </p>
+  <p><strong>macOS 14+</strong> · <strong>Pure Swift</strong> · <strong>MIT License</strong></p>
+</div>
 
 <p align="center">
   <img src="docs/hud-overlay.png" alt="TrackpadMod active volume HUD" width="460" />
