@@ -15,7 +15,7 @@ A native macOS menu bar app (Swift / SwiftUI / AppKit) that turns your MacBook t
 ## Features
 - **Hold-to-wake activation**: Hold **Fn / Globe** (configurable to Control, Option, Command, or Shift) to freeze and hide the system cursor and activate the trackpad zones. Release to return to normal trackpad behavior.
 - **Edge sliders**:
-  - **Left edge**: Slide up/down to adjust display brightness (`DisplayServices`).
+  - **Left edge**: Slide up/down to adjust display brightness (`DisplayServices`, private API — targets the main/built-in display only via `CGMainDisplayID()`; external monitors are not supported. Built for macOS 14+, tested on macOS 27.3).
   - **Right edge**: Slide up/down to adjust system volume (`CoreAudio`).
   - **Bottom edge**: Slide left/right to scrub/skip forward and back in video/media.
 - **Edge deadzone**: A quiet buffer strip separates edge sliders from the center canvas so slider drags never misfire as shape gestures.
@@ -36,6 +36,14 @@ You can also open `Package.swift` directly in Xcode for editing. To build a dist
 
 ## Permissions
 Grant **Accessibility** access under **System Settings → Privacy & Security → Accessibility** so TrackpadMod can intercept events while the trigger key is held and send media/shortcut actions.
+
+TrackpadMod runs completely locally with zero keystroke logging, telemetry, or network calls — see [SECURITY.md](SECURITY.md) for full details on privacy and private framework usage.
+
+If you download a prebuilt release and macOS Gatekeeper blocks the first launch (unnotarized build), go to **System Settings → Privacy & Security → Open Anyway**, or clear the quarantine attribute in Terminal:
+```zsh
+xattr -cr /Applications/TrackpadMod.app
+```
+*(Replace the path if you keep `TrackpadMod.app` somewhere else, such as `build/TrackpadMod.app`.)*
 
 ## License
 - Released under the [MIT License](LICENSE).
